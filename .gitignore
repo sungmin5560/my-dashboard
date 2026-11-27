@@ -1,0 +1,7 @@
+# 파이썬이 자동으로 만드는 캐시 폴더
+__pycache__/
+*.pyc
+# macOS가 자동으로 만드는 파일
+.DS_Store
+# Streamlit 비밀값(API 키 등) 파일
+.streamlit/secrets.toml
